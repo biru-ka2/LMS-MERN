@@ -42,7 +42,7 @@ Here are some screenshots of the Learning Management System:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Divyanshi2408/Learning-Management-System.git
+git clone https://github.com/biru-ka2/LMS-MERN.git
 cd lms-project
 ```
 ### 2. Install Server Dependencies
@@ -60,5 +60,5 @@ npm start
 ```
 
 ## 💬 Contact
-📧 [divyanshipal2808@gmail.com]
+📧 [bworku1221@gmail.com]
 
